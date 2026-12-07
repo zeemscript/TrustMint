@@ -4,9 +4,13 @@ on:
   push:
     paths:
       - "sdk/**"
+      - "docs/**"
+      - "*.md"
   pull_request:
     paths:
       - "sdk/**"
+      - "docs/**"
+      - "*.md"
 
 jobs:
   build:
